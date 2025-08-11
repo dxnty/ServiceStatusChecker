@@ -13,7 +13,7 @@ $emailSubject = "Service Alert: $serviceName is not running on the server $serve
 $emailBody = "The $serviceName service is not running on the server $serverHostname."
 
 # Define log file path
-$logFilePath = "C:\IIS_StatusChecker\Logs\ServiceMonitor.log" #todo: check if file path does exist, if not, require its creation (avoiding admin permission)
+$logFilePath = "C:\Service_StatusChecker\Logs\ServiceMonitor.log" #todo: check if file path does exist, if not, require its creation (avoiding admin permission)
 
 # Function to write logs
 function Write-Log {
@@ -59,4 +59,5 @@ if ($service.Status -ne "Running") {
 
 } else {
     Write-Log "[INFO] Service is running."
+
 }
